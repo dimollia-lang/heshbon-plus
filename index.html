@@ -1315,6 +1315,7 @@
         <div class="note web-store" style="display:none" data-i18n="sub.web.app"></div>
         <a class="btn web-store" style="display:none;text-decoration:none;text-align:center" href="https://apps.apple.com/app/id6819820387" target="_blank" rel="noopener" data-i18n="sub.web.ios"></a>
         <a class="btn ghost web-store" style="display:none;text-decoration:none;text-align:center" href="https://play.google.com/store/apps/details?id=plus.heshbon.app" target="_blank" rel="noopener" data-i18n="sub.web.and"></a>
+        <div class="note" id="subTrialNote" style="display:none" data-i18n="sub.trial.note"></div>
         <!-- 30.10.2026: обязательная кнопка для App Store — вернуть оплату после смены телефона -->
         <button class="btn ghost store-only bill-only" onclick="subRestoreStore(this)" data-i18n="sub.restore.store"></button>
         <!-- пока платность выключена: всё это открыто бесплатно -->
@@ -1393,7 +1394,7 @@
 
 </div>
 
-<script src="i18n.js?v=1273"></script><!-- версию бампать при правке словаря: иначе браузер и WebView отдают старый кеш -->
+<script src="i18n.js?v=1274"></script><!-- версию бампать при правке словаря: иначе браузер и WebView отдают старый кеш -->
 <script>
 // В APK страница грузится с file:// — включаем нативные отступы под статус-бар
 if (location.protocol === 'file:') document.body.classList.add('native');
@@ -3072,6 +3073,53 @@ function rcClaim() {
 function rcCancelled(e) {
   return !!(e && (e.userCancelled === true || e.code === '1' || /cancel/i.test(e.message || '')));
 }
+/* 03.12.2026: бесплатная неделя (introductory offer в App Store, offer trial-7d в Google Play).
+   Условия пробы берём из самого магазина (product.introPrice), поэтому окно никогда не обещает
+   того, чего магазин не даст: нет предложения или человек уже пробовал — кнопки остаются обычными.
+   Требование Apple 3.1.2: длительность пробы и цена после неё видны до нажатия «оформить». */
+let rcTrial = null;   // { monthly: {days, price}, yearly: {...} } — кэш на сессию
+function rcTrialDays(ip) {
+  const n = +ip.periodNumberOfUnits || 1, u = String(ip.periodUnit || '').toUpperCase();
+  return u === 'WEEK' ? n * 7 : u === 'MONTH' ? n * 30 : u === 'YEAR' ? n * 365 : n;
+}
+function rcTrialLoad() {
+  if (rcTrial) return Promise.resolve(rcTrial);
+  return rcInit().then(P => Promise.resolve(P.getOfferings()).then(o => {
+    const list = (o && o.current && o.current.availablePackages) || [];
+    const ios = window.Capacitor.getPlatform && window.Capacitor.getPlatform() === 'ios';
+    const ids = list.map(p => p.product && p.product.identifier).filter(Boolean);
+    // На iOS магазин сам знает, пробовал ли человек; на Android право на пробу проверяет Google при оплате.
+    const elig = ios && P.checkTrialOrIntroductoryPriceEligibility
+      ? Promise.resolve(P.checkTrialOrIntroductoryPriceEligibility({ productIdentifiers: ids })).catch(() => ({}))
+      : Promise.resolve({});
+    return elig.then(el => {
+      const out = {};
+      list.forEach(pkg => {
+        const pr = pkg.product || {}, ip = pr.introPrice;
+        const st = el && el[pr.identifier] && el[pr.identifier].status;
+        if (!ip || +ip.price !== 0 || st === 1) return;   // 1 = INELIGIBLE (уже пользовался пробой)
+        out[pkg.packageType === 'ANNUAL' ? 'yearly' : 'monthly'] = { days: rcTrialDays(ip), price: pr.priceString || '' };
+      });
+      rcTrial = out;
+      return out;
+    });
+  }));
+}
+function rcTrialRender() {
+  if (!nativeStore() || subActive()) return;
+  rcTrialLoad().then(tr => {
+    let any = false;
+    ['monthly', 'yearly'].forEach(plan => {
+      const x = tr[plan];
+      const btn = document.querySelector('#premModal button[onclick^="subBuy(' + "'" + plan + "'" + '"]');
+      if (!btn || !x) return;
+      any = true;
+      btn.textContent = tf(plan === 'yearly' ? 'sub.trial.y' : 'sub.trial.m', { n: x.days, p: x.price });
+    });
+    const note = document.getElementById('subTrialNote');
+    if (note) note.style.display = any ? '' : 'none';
+  }).catch(() => {});
+}
 
 // Оплата: в магазинных сборках — нативная покупка, на сайте — Stripe Checkout.
 function subBuy(plan, btn) {
@@ -3199,6 +3247,7 @@ function subRender() {
   // «восстановить покупки» и условия магазина — только в сборках App Store / Google Play
   const store = !!nativeStore();
   document.querySelectorAll('.store-only').forEach(el => { el.style.display = store ? '' : 'none'; });
+  if (store && !on) rcTrialRender();   // перевод кнопок мог затереть текст про пробную неделю
   if (store) {
     const lg = document.querySelector('[data-i18n-html="prem.legal"]');
     if (lg) lg.innerHTML = t('prem.legal.store');   // в магазине платит не Stripe, а Apple/Google
@@ -3238,6 +3287,7 @@ function subOpen(reason) { // paywall: воркер ответил 402 либо 
   const m = document.getElementById('premModal');
   if (m) m.style.display = 'flex';
   if (reason) subMsg(t(reason === 'paid_only' ? 'sub.gate.paid' : 'sub.gate.free'), true);
+  rcTrialRender();
 }
 
 /* ======= Каталог специалистов и связь с аудиторией (v1.22) =======
