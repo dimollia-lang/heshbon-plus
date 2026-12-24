@@ -1,182 +1,186 @@
 {
  "pitzuim": {
-  "hash": "39f62d5844a5b53551ce2f9050426f0970ee0657",
-  "date": "2026-12-22"
+  "hash": "7c3ca6a171a7d5084d79a5f55d5d45f591727cbe",
+  "date": "2026-12-24"
  },
  "otpusk": {
-  "hash": "afcd3c11c402313d3309c3baca3ab2ce2d52b04c",
-  "date": "2026-12-22"
+  "hash": "98154d66c6de08ca5f5da7978d0280f4eb1e3c90",
+  "date": "2026-12-24"
  },
  "bolnichnyy": {
-  "hash": "ba99ea6fff81899c8fe967d31c1ded2bb90030c2",
-  "date": "2026-12-22"
+  "hash": "16df4d2a6bc00061ae9e46a1fc3428892c240357",
+  "date": "2026-12-24"
  },
  "sverhurochnye": {
-  "hash": "0185aa4be915b1f2209500ad198887e6e280f029",
-  "date": "2026-12-22"
+  "hash": "05a0459ae3c0dfdc6769a1dacf0be2c7410a900e",
+  "date": "2026-12-24"
  },
  "tlush": {
-  "hash": "a9234271ce6b0ddc4c396fa6686205027dc259c4",
-  "date": "2026-12-22"
+  "hash": "77dbaf40df5ea92782300aaeb4d6ead099739a7a",
+  "date": "2026-12-24"
  },
  "netto-kalkulyator": {
-  "hash": "7bda78e4d69f73d08a388936d0e92695e60de153",
-  "date": "2026-12-22"
+  "hash": "a774bd10c291a99a99dfad6a1e9ecaa52a15268c",
+  "date": "2026-12-24"
  },
  "havraa": {
-  "hash": "ab0282a853901d35dfbe7523ad31f6867078f2fc",
-  "date": "2026-12-22"
+  "hash": "c617c6b745d3a765d1141fa5ef0db87704456a7b",
+  "date": "2026-12-24"
  },
  "nesiot": {
-  "hash": "246c595255789ccca43be45e756c2024461e2139",
-  "date": "2026-12-22"
+  "hash": "83d75b3d76fc20c8fd38f3d6b7e212048934395e",
+  "date": "2026-12-24"
  },
  "minimalnaya-zarplata": {
-  "hash": "609f3a0e32140cfec644e99d5c86d8cd09b48c4b",
-  "date": "2026-12-22"
+  "hash": "dfbee49a08cd6a88cd58425cbd0eb1208a2e4d21",
+  "date": "2026-12-24"
  },
  "uvolnenie-shimua": {
-  "hash": "2ba8017bda19a5db0ac6fa604be12d33f2c332d5",
-  "date": "2026-12-22"
+  "hash": "9f1a07d4005512a54e7f79282d55beabad547aa5",
+  "date": "2026-12-24"
  },
  "avtala": {
-  "hash": "f80a288bfc2cdc1208be85df2a7098bb8c7d88cb",
-  "date": "2026-12-22"
+  "hash": "4b1cb8618531720f5f9d3cb9c765e325fcfae146",
+  "date": "2026-12-24"
  },
  "dmei-chag": {
-  "hash": "c10f357e0246d2b279ed780c5460a3f9fcd6478a",
-  "date": "2026-12-22"
+  "hash": "390258bb75170b33ba4147d03e42ee43338dd1e6",
+  "date": "2026-12-24"
  },
  "pensiya": {
-  "hash": "c8ff789916735d79361b3826736231a4d154de76",
-  "date": "2026-12-22"
+  "hash": "90f16c86e5e3248c7b37e8592310056ae70ff267",
+  "date": "2026-12-24"
  },
  "nekudot-zikuy": {
-  "hash": "002676e085f03e09b97f7597eb1243a596330395",
-  "date": "2026-12-22"
+  "hash": "83051aa42ae232eba944227b0a369cb632e6ab98",
+  "date": "2026-12-24"
  },
  "dmei-leda": {
-  "hash": "56a0d3cc30cce24632c485ee7aaaa5f6c82fccf3",
-  "date": "2026-12-22"
+  "hash": "4e5a662dcc7614b9fc5f86ce3e74920cc035ca3f",
+  "date": "2026-12-24"
  },
  "teunat-avoda": {
-  "hash": "19c96737beee98270619193533a2e27f188560a7",
-  "date": "2026-12-22"
+  "hash": "331b5ac317c5158291fe66a70d16542d24238506",
+  "date": "2026-12-24"
  },
  "miluim": {
-  "hash": "5572536974380fdf73dc1128eb2afa1834323ac9",
-  "date": "2026-12-22"
+  "hash": "34b61fb305125f844cf0fe6414b738f81f49b186",
+  "date": "2026-12-24"
  },
  "vozvrat-naloga": {
-  "hash": "07e00e50cbeb6fc451d0719b238f889d32637df4",
-  "date": "2026-12-22"
+  "hash": "e8c2813730236cbdf76ce7a329734e1ccc0c570c",
+  "date": "2026-12-24"
  },
  "kak-zabrat-pitzuim": {
-  "hash": "9c1867714ba747da10316257bb3757c063c0ef73",
-  "date": "2026-12-22"
+  "hash": "5e8f4d762bc1f4825db6b31a8d2221bbb645009d",
+  "date": "2026-12-24"
  },
  "_hub": {
-  "hash": "f24bc5909f00bd07f8ad30661d85801a07173596",
-  "date": "2026-12-22"
+  "hash": "d74875027413486648b2d0ce436bfd31ceb65d0c",
+  "date": "2026-12-24"
  },
  "_home": {
-  "hash": "e4eee7ad5766486260a6b7886562fe345ea903a4",
-  "date": "2026-12-22"
+  "hash": "8c7f946630097889cac71d7628e3bbac96fc3963",
+  "date": "2026-12-24"
  },
  "rabota-v-shabbat": {
-  "hash": "355722a1aaf7025648c9527a6aee72de7f268736",
-  "date": "2026-12-22"
+  "hash": "ebbfa5db5c6f5bb20ad17483be8f1720eba51081",
+  "date": "2026-12-24"
  },
  "nochnaya-smena": {
-  "hash": "6838600e343a7677f07bab11beb14af6f2c23828",
-  "date": "2026-12-22"
+  "hash": "d995f8103dc1381d19f650140b76988c52c518a2",
+  "date": "2026-12-24"
  },
  "zaderzhka-zarplaty": {
-  "hash": "38e0abcfdbc12f0f2827d375537559892b698d99",
-  "date": "2026-12-22"
+  "hash": "cef1edaf9af391e341be7159df529f803dc91883",
+  "date": "2026-12-24"
  },
  "uderzhaniya": {
-  "hash": "e3a2d91a11786d5b7498b10df3fd35df4cef5688",
-  "date": "2026-12-22"
+  "hash": "94cc1c5c1d2db98928849351de2494b392928343",
+  "date": "2026-12-24"
  },
  "keren-hishtalmut": {
-  "hash": "9bc21192aac5896679f742a0c849e8e90e27876c",
-  "date": "2026-12-22"
+  "hash": "19751a78ce5141657c75bddc3a3f2b8425e6cb08",
+  "date": "2026-12-24"
  },
  "maanak-avoda": {
-  "hash": "ef91ebd37884efa87550c73569750f372c453663",
-  "date": "2026-12-22"
+  "hash": "280572e388518819395895d5b04e48b383954000",
+  "date": "2026-12-24"
  },
  "chaevye": {
-  "hash": "2f5146cb093da9e5f2ea4164342e38feff33bf20",
-  "date": "2026-12-22"
+  "hash": "41e2d5b609794cefff74ebef31552117ce5e0fb1",
+  "date": "2026-12-24"
  },
  "podrostki": {
-  "hash": "f51e28f11a5d73e0aa48e09cccc62878cca852f1",
-  "date": "2026-12-22"
+  "hash": "616b6355185be421a715c73f8084a735386255a0",
+  "date": "2026-12-24"
  },
  "teum-mas": {
-  "hash": "b4dcb76d459f784a7edb5c813031ab3f45059e64",
-  "date": "2026-12-22"
+  "hash": "c2db11de1aac0b5d7f730af31044c546798bee5d",
+  "date": "2026-12-24"
  },
  "hodaa-le-oved": {
-  "hash": "b923b0ae01661f0387fadf5b264ed0558bdfad0b",
-  "date": "2026-12-22"
+  "hash": "a016a4b9f2811fd64e15a2fae615093231e3db49",
+  "date": "2026-12-24"
  },
  "beremennost": {
-  "hash": "7d6ef3be29a6d4c9ad6e94e955dc32134c7eaf8c",
-  "date": "2026-12-22"
+  "hash": "2ee5489908835f41800cfa2963c9553355c933df",
+  "date": "2026-12-24"
  },
  "pereryvy": {
-  "hash": "c5c135cf5c8c9fc34bf8dd1be0f4c167d7ff61ba",
-  "date": "2026-12-22"
+  "hash": "8ee943362e26335538e504eded256e589bb4a9f8",
+  "date": "2026-12-24"
  },
  "bituah-leumi": {
-  "hash": "cd08b8bf5ddeb91bd6e3b33f2e18593ccfa91efa",
-  "date": "2026-12-22"
+  "hash": "6fc2a15bb1e86a2e1889c297346608503165224c",
+  "date": "2026-12-24"
  },
  "ashlamat-hachnasa": {
-  "hash": "dccb70a8256de1eb21fb98b79b0cd47678a09517",
-  "date": "2026-12-22"
+  "hash": "9e280586183140237086b3952d539f029a72cfd1",
+  "date": "2026-12-24"
  },
  "bituah-briut": {
-  "hash": "5d4ddcd47bf3c1f5949756928fb1e634eae694cc",
-  "date": "2026-12-22"
+  "hash": "8fdbf708368548d943f80d71b9bda2963318cbe0",
+  "date": "2026-12-24"
  },
  "vozvrat-naloga-kak-podat": {
-  "hash": "9eeb0a621d9a7c0c3bfe0e9d92b44728c820b7e2",
-  "date": "2026-12-22"
+  "hash": "9172486318c8af54f9a5afd7474488e3c5c0bd34",
+  "date": "2026-12-24"
  },
  "har-a-kesef": {
-  "hash": "bbb6aabfa0e03a01cff23cb20048f588bb05a74c",
-  "date": "2026-12-22"
+  "hash": "7e6fc00f22e1f2058f3c506d3b00758bdd815a9e",
+  "date": "2026-12-24"
  },
  "ovdan-kosher-avoda": {
-  "hash": "c9167f4210646c332e7e568ef2d31d941ba578db",
-  "date": "2026-12-22"
+  "hash": "15fe3564e430140cba3767e6d0377e1e7c8193af",
+  "date": "2026-12-24"
  },
  "bituah-siudi": {
-  "hash": "a95ca9a68bdba66a5e055b31b9244dd0e9c432b2",
-  "date": "2026-12-22"
+  "hash": "e6772597c0551c3869a980b477385e7a5481d140",
+  "date": "2026-12-24"
  },
  "bituah-menahalim": {
-  "hash": "86020038ad4825a90231fa57d24f18778c12d349",
-  "date": "2026-12-22"
+  "hash": "b5f9952b4e25f79e45dd564144dfc30822c6b939",
+  "date": "2026-12-24"
  },
  "kitzbat-zikna": {
-  "hash": "98e0a52c5ba77294c3632c227df4a6ac189005b3",
-  "date": "2026-12-22"
+  "hash": "a935faa17b700dcd64aba408f0c5c6289c446142",
+  "date": "2026-12-24"
  },
  "tofes-627": {
-  "hash": "5f6f877bc2eb1517ace7cf184ead76a88545b0cf",
-  "date": "2026-12-22"
+  "hash": "df0663006fb35e54ab25df89bfe26fcf9f9ad320",
+  "date": "2026-12-24"
  },
  "bituah-haim": {
-  "hash": "3f213404782f285e8f9566df6a4328aa299224dd",
-  "date": "2026-12-22"
+  "hash": "1222c723a208cd6a27191536d4f1c27f35abdb0d",
+  "date": "2026-12-24"
  },
  "tofes-161": {
-  "hash": "43409859374111aaaa67969aaa580f2dff1fd4c4",
-  "date": "2026-12-22"
+  "hash": "bae3607ff15afee7f7beb862cc5392301ca9b0f1",
+  "date": "2026-12-24"
+ },
+ "gimlat-siud": {
+  "hash": "d88cfa5bfb34ce780748b96e2bb44f2e6a8a07a5",
+  "date": "2026-12-24"
  }
 }
